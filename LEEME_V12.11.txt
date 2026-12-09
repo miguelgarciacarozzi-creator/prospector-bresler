@@ -1,0 +1,12 @@
+PROSPECTOR BRESLER V12.11 - CORRECCION SINCRONIZACION UUID
+
+- Parte de V12.10 Seguimientos Limpios.
+- Mantiene respaldo local IndexedDB.
+- Mantiene la conversión de prospectos locales a UUID real de Supabase.
+- Si un prospecto pendiente falla, la sincronización continúa intentando los demás registros.
+- Si una visita pendiente falla, la sincronización continúa con las siguientes en vez de bloquear toda la cola.
+- Los registros que no puedan sincronizarse permanecen guardados localmente para un nuevo intento.
+- Se actualiza la versión de caché del Service Worker a prospector-v12-11-syncfix.
+
+IMPORTANTE
+No borrar datos del navegador ni desinstalar la aplicación mientras existan registros pendientes.

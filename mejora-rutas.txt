@@ -1,0 +1,17 @@
+Ruta 1: 19.61 km -> 10.80 km | reducción geométrica 45.0%
+Ruta 2: 20.38 km -> 5.85 km | reducción geométrica 71.3%
+Ruta 3: 33.14 km -> 8.42 km | reducción geométrica 74.6%
+Ruta 4: 73.91 km -> 9.01 km | reducción geométrica 87.8%
+Ruta 5: 35.42 km -> 8.86 km | reducción geométrica 75.0%
+Ruta 6: 68.51 km -> 15.66 km | reducción geométrica 77.1%
+Ruta 7: 45.51 km -> 9.72 km | reducción geométrica 78.6%
+Ruta 8: 32.14 km -> 8.10 km | reducción geométrica 74.8%
+Ruta 9: 43.38 km -> 9.10 km | reducción geométrica 79.0%
+Ruta 10: 68.73 km -> 15.72 km | reducción geométrica 77.1%
+Ruta 11: 75.88 km -> 14.56 km | reducción geométrica 80.8%
+Ruta 12: 93.70 km -> 10.62 km | reducción geométrica 88.7%
+Ruta 13: 91.94 km -> 12.17 km | reducción geométrica 86.8%
+Ruta 14: 76.96 km -> 12.07 km | reducción geométrica 84.3%
+Ruta 15: 68.26 km -> 12.09 km | reducción geométrica 82.3%
+Ruta 16: 46.56 km -> 15.22 km | reducción geométrica 67.3%
+Ruta 17: 144.38 km -> 88.15 km | reducción geométrica 38.9%
