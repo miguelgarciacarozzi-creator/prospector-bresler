@@ -1,0 +1,11 @@
+PROSPECTOR BRESLER V12.12 - REPARACION UUID LOCAL
+
+- Repara visitas antiguas que quedaron ligadas a identificadores local-...
+- Busca primero el prospecto por RUT normalizado en Supabase.
+- Si el prospecto sigue en la cola local, intenta crearlo y obtener su UUID real.
+- Como recuperación final, busca una coincidencia única por nombre.
+- Sustituye clientId y payload.cliente_id antes de sincronizar la visita.
+- Un registro con error no detiene la sincronización de los demás.
+- Mantiene fotografías, progreso local, rutas y seguimientos.
+
+IMPORTANTE: no borrar datos del navegador ni desinstalar la aplicación mientras haya pendientes.
