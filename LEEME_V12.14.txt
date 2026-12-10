@@ -1,0 +1,9 @@
+PROSPECTOR BRESLER V12.14 - UUID FIX CONTROLADO
+
+- La pantalla Respaldo local debe mostrar V12.14 UUID FIX.
+- Repara visitas con ID local mediante RUT, prospecto local o coincidencia normalizada de nombre.
+- Un registro con error no detiene los demás.
+- Fuerza una caché nueva del Service Worker.
+- No elimina los registros pendientes.
+
+No borrar datos del navegador ni desinstalar la aplicación mientras existan pendientes.
